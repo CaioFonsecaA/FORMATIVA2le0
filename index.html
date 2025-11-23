@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Endereço Inteligente - Consulta CEP</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Endereço Inteligente</h2>
+
+        <form id="form-endereco">
+            <div class="campo">
+                <label for="cep">CEP</label>
+                <input type="text" id="cep" maxlength="8" placeholder="Digite o CEP" required>
+            </div>
+
+            <div class="campo">
+                <label for="logradouro">Logradouro</label>
+                <input type="text" id="logradouro" readonly>
+            </div>
+
+            <div class="campo">
+                <label for="bairro">Bairro</label>
+                <input type="text" id="bairro" readonly>
+            </div>
+
+            <div class="campo">
+                <label for="cidade">Cidade</label>
+                <input type="text" id="cidade" readonly>
+            </div>
+
+            <div class="campo">
+                <label for="uf">UF</label>
+                <input type="text" id="uf" readonly>
+            </div>
+
+            <p id="erro" class="erro"></p>
+        </form>
+    </div>
+
+    <script src="js/script.js" defer></script>
+
+</body>
+
+</html>
